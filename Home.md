@@ -1,4 +1,4 @@
-string sIncomeValue = @"Internet - Free WiFi
+		string sIncomeValue = @"Internet - Free WiFi
 		Entertainment - 32-inch flat-screen TV with satellite
 		channels
 		Food & Drink - Refrigerator, cofee/tea maker, room service, and microwave (on
