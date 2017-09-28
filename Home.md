@@ -62,12 +62,6 @@
 					//sIncomeValue to log
 				}
 			}
-			//check
-			//foreach (KeyValuePair<string,string> objKV in dicHeadersAndText)
-			//{
-			//	Console.WriteLine(objKV.Key);
-			//	Console.WriteLine(objKV.Value);
-			//}
 		}
 		catch (Exception exc)
 		{
@@ -79,4 +73,10 @@
 		{
 			dicHeadersAndText.Add("", sIncomeValue);
 		}
+		//check
+		//foreach (KeyValuePair<string,string> objKV in dicHeadersAndText)
+		//{
+		//	Console.WriteLine(objKV.Key);
+		//	Console.WriteLine(objKV.Value);
+		//}
 		// CONVERT to JSON[] room_description[]/header/text
